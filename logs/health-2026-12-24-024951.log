@@ -1,0 +1,31 @@
+--------------------------------------------------
+[0;34m         LINUX SYSTEM HEALTH MONITOR[0m
+--------------------------------------------------
+
+SYSTEM INFORMATION
+Operating System : Ubuntu 24.04.5 LTS
+Hostname         : DESKTOP-82OMTFV
+Uptime           : up 2 days, 19 hours, 42 minutes
+Date             : Thu Dec 24 02:49:51 UTC 2026
+--------------------------------------------------
+
+RESOURCE UTILIZATION
+[0;32m[OK][0m CPU Usage: 0%
+[0;32m[OK][0m Memory Usage: 38%
+[0;32m[OK][0m Disk Usage: 2%
+--------------------------------------------------
+
+TOP 5 CPU-CONSUMING PROCESSES
+    PID COMMAND         %CPU %MEM
+ 114791 ps               200  0.1
+ 114774 bash             1.7  0.0
+  96297 java             1.5 16.7
+ 114775 tee              0.8  0.0
+  96537 java             0.6  4.0
+--------------------------------------------------
+
+OVERALL SYSTEM STATUS
+[0;32mSYSTEM STATUS: HEALTHY[0m
+--------------------------------------------------
+
+Monitoring completed successfully.
